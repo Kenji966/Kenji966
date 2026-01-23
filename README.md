@@ -44,7 +44,7 @@ My philosophy is simple: **Great code should be invisible, but the fun should be
 *  成果 :  
 世界観を一切壊さずにBotを排除することに成功。「技術的な定石」ではありませんでしたが、プレイヤー体験としては「最も心地よい方法」を選べたと自負しています。
 
-
+-
 
 
 【Kinect】ハードの限界を「工夫」と「根性」で超えた話
