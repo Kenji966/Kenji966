@@ -26,7 +26,7 @@ My philosophy is simple: **Great code should be invisible, but the fun should be
 
 ---
 
-**「制限の中でこそ、最大の創造」**
+** 🧩「制限の中でこそ、最大の創造」**
 
 
 【課題解決のアプローチ例】
