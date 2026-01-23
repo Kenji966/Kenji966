@@ -71,5 +71,5 @@ Unlike typical engineers who stick strictly to specs, I specialize in **Technica
 ---
 
 ### 📫 Contact
-* **Portfolio:** [kenji-dev.gamevercel.app](https://kenji-gamedev.vercel.app)
-* **Email:** [kin.ma9225@gmail.com]
+* **Portfolio:** [Click Here](https://kenji-gamedev.vercel.app)
+* **Email:** [Click Here](kin.ma9225@gmail.com)
