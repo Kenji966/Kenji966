@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi there, I'm Kenji! 👋
 
-<!--
-**Kenji966/Kenji966** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Game Developer focusing on **Gameplay Logic** and **System Architecture**.
+I build modular, scalable systems for Action RPGs and AR applications.
 
-Here are some ideas to get you started:
+**🛠 Tech Stack**
+* **Engine:** Unity 6, Unity 2022 LTS
+* **Language:** C#
+* **Core Skills:** Finite State Machine (FSM), 3C (Character/Camera/Control), AR Foundation
+* **Tools:** DOTween, Cinemachine, Input System
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🚀 Featured Projects**
+* **[Project Glass NPC Architecture](Link_to_repo):** A clean FSM implementation for complex AI behavior.
+* **[RPG Combat System](Link_to_repo):** A full 3rd-person combat loop with combo chaining.
+* **[AR Educational Game](Link_to_repo):** Mobile AR game with voice recognition & localization.
+
+**📫 Contact**
+* **Portfolio:** [kenji-dev.vercel.app](https://kenji-dev.vercel.app)
+* **Email:** [你的Email]
