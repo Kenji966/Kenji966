@@ -1,53 +1,75 @@
-# Analysis → Creative Engineering → Visual Verification.
+# Hi there, I'm Kenji! 👋
 
-> **Unity Game Developer** bridging the gap between abstract gameplay concepts and robust C# systems.
-> **抽象的なゲームのアイデアを、堅牢なC#システムへと具現化するUnityエンジニア。**
+> **Analysis → Creative Engineering → Visual Verification**
 
----
-
-### 🇬🇧 About Me
+I am a **Unity Game Developer** who bridges the gap between abstract gameplay concepts and robust C# systems.
 My philosophy is simple: **Great code should be invisible, but the fun should be tangible.**
 
-Unlike typical engineers who strictly stick to specifications, I specialize in **Technical Design**—finding creative engineering solutions to prioritize **User Experience (UX)** over standard technical implementations. I don't just "write code"; I engineer experiences.
-
-### 🇯🇵 自己紹介
-私の哲学はシンプルです。**「優れたコードは『透明』であり、楽しさは『確実』であるべきだ」**。
-
-単に仕様書通りに実装するだけでなく、**「テクニカルデザイン」**を得意としています。標準的な実装では解決できない課題に対し、ユーザー体験（UX）を最優先するための技術的な「工夫」を凝らすことで、プレイヤーにとって最高の体験をエンジニアリングします。
+[![Unity](https://img.shields.io/badge/Unity-6%2B-black?style=flat&logo=unity)](https://unity.com/)
+[![Language](https://img.shields.io/badge/C%23-System%20Architecture-blue)](https://docs.microsoft.com/en-us/dotnet/csharp/)
+[![Location](https://img.shields.io/badge/Location-UK%20%7C%20Japan-red)]()
 
 ---
 
-### 💡 Signature Solves (代表的な解決事例)
+### 🇯🇵 日本語のプロフィール (Click to Open)
+<details>
+<summary><strong>Unity ゲーム開発者 | ケンジ</strong></summary>
 
-#### 1. The "Diegetic" Bot Protection (UX First Security)
-**🛡 世界観を壊さないBot対策（没入型セキュリティ）**
+<br>
 
-* **Challenge:**
-    * 🇬🇧 Implementing standard ReCAPTCHA in a live game would break immersion with a jarring web popup.
-    * 🇯🇵 一般的なReCAPTCHA（画像選択など）をゲームに導入すると、没入感が損なわれるという課題がありました。
-* **Solution:**
-    * 🇬🇧 Instead of an external API, I designed an **in-game verification mini-game**. Players tap randomized patterns using existing game assets.
-    * 🇯🇵 外部ツールを使わず、ゲーム内アセットを使用した**「認証ミニゲーム」**を実装。ランダムなパターンをタップさせることで、ゲームプレイの一部として認証を行わせました。
-* **Result:**
-    * 🇬🇧 Successfully blocked bots while keeping the player fully immersed. It wasn't the "industry standard," but it was the **player-first** way.
-    * 🇯🇵 プレイヤーの没入感を維持したまま、Botの排除に成功。「業界標準」ではなく「プレイヤーファースト」な解決策を実現しました。
+**「分析 → 創造的エンジニアリング → 視覚的検証」**
 
-#### 2. The Kinect Wand (Overcoming Hardware Limits)
-**🪄 ハードウェアの限界を超える（Kinect Wand）**
+私は、抽象的なゲームプレイの概念と堅牢なC#システムとの橋渡しをするUnity開発者です。
+私の哲学はシンプルです。**「コードは黒子であり、楽しさこそが主役であるべき」**。
 
-* **Challenge:**
-    * 🇬🇧 The Kinect sensor could track hands but was physically unable to track the rotation of a thin wand for a wizarding experience.
-    * 🇯🇵 Kinectセンサーは「手」の位置は認識できますが、魔法使いの体験に必要な「細い杖の回転」までは物理的にトラッキングできませんでした。
-* **Solution:**
-    * 🇬🇧 I implemented a **predictive offset algorithm**. By combining fixed player positioning (Operations) with a mathematical hypothesis of "how a human holds a wand", I virtually calculated the wand tip's position.
-    * 🇯🇵 不安定な画像認識に頼るのではなく、**「予測オフセットアルゴリズム」**を実装しました。プレイヤーの立ち位置（運用）と、「人間が杖をどう握るか」という数学的仮説（コード）を組み合わせ、杖先の位置を仮想的に算出しました。
-* **Result:**
-    * 🇬🇧 Delivered a magical, responsive feel that survived hundreds of hours of public use, proving that **math and ingenuity can outperform hardware specs.**
-    * 🇯🇵 数百時間の運用に耐えうる、魔法のようなレスポンスを実現。「数学と工夫（アイデア）でハードウェアの限界を超えられる」ことを証明しました。
+仕様書通りに動くだけのエンジニアではなく、私は **テクニカルデザイン** を専門としています。標準的な実装よりも、ユーザー体験（UX）を最優先するための創造的な「解決策（Workarounds）」を見つけ出すことを得意としています。
+
+**【現在のステータス】**
+ロンドン（またはリモート）にて、インパクトのあるゲーム体験を共に作り上げる機会を探しています。
+
+</details>
 
 ---
 
-### 🚀 Current Status
-* **Looking for:** Opportunities in **London 🇬🇧** (or Remote).
-* **Focus:** Creating impactful gameplay experiences with Unity & C#.
-* **Languages:** English, Japanese
+### 🧩 My Engineering Philosophy: "UX First"
+Unlike typical engineers who stick strictly to specs, I specialize in **Technical Design**—finding creative engineering solutions to prioritize Player Immersion.
+
+#### 【Signature Solves】
+
+**🛡️ The "Diegetic" Bot Protection (UX First Security)**
+* **Challenge:** Implementing standard ReCAPTCHA in a live game would break immersion with a jarring web popup.
+* **Solution:** Designed an in-game verification mini-game where players tap randomized patterns using existing game assets.
+* **Result:** Successfully blocked bots while keeping the player fully immersed. Not the "industry standard" way, but the **player-first** way.
+
+**🪄 The Kinect Wand (Overcoming Hardware Limits)**
+* **Challenge:** The Kinect sensor could track hands but couldn't detect the rotation of a thin wand.
+* **Solution:** Implemented a predictive offset algorithm combinining fixed player positioning with a mathematical hypothesis of "human ergonomics."
+* **Result:** Delivered a responsive wizarding experience that survived hundreds of hours of public use, proving that **math and ingenuity can outperform hardware specs.**
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Tech Stack | Description |
+| :--- | :--- | :--- |
+| **[Project Glass NPC Architecture](https://github.com/Kenji966/Project-Glass-NPC-Architecture)** | `FSM` `Delegate` `Unity 6` | A modular **Finite State Machine** for complex NPC lifecycles (Spawn → Order → React). Features O(1) state dispatching. |
+| **[RPG Combat System](https://github.com/Kenji966/Rpg-Action-Character-Controller-Combat-System)** | `3C` `DOTween` `Cinemachine` | A full **3rd-person combat loop** with combo chaining, camera lock-on, and hit-stop feedback. |
+| **[AR Educational Game](https://github.com/Kenji966/AR-Educational-Mini-Game)** | `AR Foundation` `Mobile` | An interactive learning game featuring **voice recognition**, localization, and dynamic UI. |
+
+---
+
+### 🛠 Tech Stack
+
+**Core:**
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white)
+![AR Foundation](https://img.shields.io/badge/AR_Foundation-000000?style=flat-square&logo=unity&logoColor=white)
+
+**Architecture & Tools:**
+`Finite State Machine (FSM)` `SOLID Principles` `Input System` `Cinemachine` `DOTween` `Git`
+
+---
+
+### 📫 Contact
+* **Portfolio:** [kenji-dev.gamevercel.app](https://kenji-gamedev.vercel.app)
+* **Email:** [kin.ma9225@gmail.com]
