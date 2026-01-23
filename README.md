@@ -32,7 +32,7 @@ My philosophy is simple: **Great code should be invisible, but the fun should be
 【課題解決のアプローチ例】
 
 
-【Bot 対策】技術よりも「体験」を優先した話
+🚀【Bot 対策】技術よりも「体験」を優先した話
 技術よりも「体験」を優先し、セキュリティすらも遊びに変える
 
 *  課題 :  
@@ -46,7 +46,7 @@ My philosophy is simple: **Great code should be invisible, but the fun should be
 
      
 
-【Kinect】ハードの限界を「工夫」と「根性」で超えた話
+🚀【Kinect】ハードの限界を「工夫」と「根性」で超えた話
 ハードの限界を「工夫」と「泥臭い調整」で突破する
 
 *  課題：
