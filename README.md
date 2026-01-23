@@ -35,7 +35,7 @@ My philosophy is simple: **Great code should be invisible, but the fun should be
 【Bot 対策】技術よりも「体験」を優先した話
 技術よりも「体験」を優先し、セキュリティすらも遊びに変える
 
-* ** 課題：: **
+*  課題 : 
 運営中のゲームで不正アクセス対策が必要になった際、Googleの認証システム（reCAPTCHA等）の導入が検討されました。しかし、ゲーム起動直後にWebライクな認証画面が出ることは、プレイヤーの没入感を著しく削ぐと判断しました。
 
 * ** 解決策（発想の転換）: **
