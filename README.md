@@ -94,7 +94,7 @@ Unlike typical engineers who stick strictly to specs, I specialize in **Technica
 | :--- | :--- | :--- |
 | **[Project Glass NPC Architecture](https://github.com/Kenji966/Project-Glass-NPC-Architecture)** | `FSM` `Delegate` `Unity 6` | A modular **Finite State Machine** for complex NPC lifecycles (Spawn → Order → React). Features O(1) state dispatching. |
 | **[RPG Combat System](https://github.com/Kenji966/Rpg-Action-Character-Controller-Combat-System)** | `3C` `DOTween` `Cinemachine` | A full **3rd-person combat loop** with combo chaining, camera lock-on, and hit-stop feedback. |
-| **[AR Educational Game](https://github.com/Kenji966/AR-Educational-Mini-Game)** | `AR Foundation` `Mobile` | An interactive learning game featuring **voice recognition**, localization, and dynamic UI. |
+| **[AR Educational Game](https://github.com/Kenji966/AR-Educational-Mini-Game-)** | `AR Foundation` `Mobile` | An interactive learning game featuring **voice recognition**, localization, and dynamic UI. |
 
 ---
 
