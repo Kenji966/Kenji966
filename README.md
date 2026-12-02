@@ -1,114 +1,102 @@
-# Hi there, I'm Kenji! 👋
 
-> **Analysis → Creative Engineering → Visual Verification**
+# こんにちは、犬G（Kenji）です 👋
 
-I am a **Unity Game Developer** who bridges the gap between abstract gameplay concepts and robust C# systems.
-My philosophy is simple: **Great code should be invisible, but the fun should be tangible.**
+ゲーム開発歴9年目のゲームデベロッパーです。
 
-[![Unity](https://img.shields.io/badge/Unity-6%2B-black?style=flat&logo=unity)](https://unity.com/)
-[![Language](https://img.shields.io/badge/C%23-System%20Architecture-blue)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-[![Location](https://img.shields.io/badge/Location-UK%20%7C%20Japan-red)]()
+Unityを中心に、個人開発からチーム開発まで、
+ゲームの企画・設計・プログラミング・UI・演出など、
+ゲーム制作における幅広い分野に携わっています。
 
----
+エンジニアとして技術的な実現を追求するだけでなく、
+ゲームデザイナーとして「その技術をどう遊びにつなげるか」を
+大切にしています。
 
-### 🇯🇵 日本語のプロフィール (Click to Open)
-<details>
-<summary><strong>Unity ゲーム開発者 | ケンジ</strong></summary>
+## 🎮 Currently Developing
 
-<br>
+### SUMIGIRI -墨斬り-
 
-**「分析 → 創造的エンジニアリング → 視覚的検証」**
+白黒漫画の世界を舞台に、筆と漢字で戦う
+3Dハイスピードアクションゲーム。
 
-私は、抽象的なゲームプレイの概念と堅牢なC#システムとの橋渡しをするUnity開発者です。
-私の哲学はシンプルです。
-**「動かしていて気持ちいいを、ひたすら追求したい！」**。
+漢字の構成を活かした独自のスキルシステムと、
+墨による鮮烈なビジュアル表現を特徴としています。
 
-仕様書通りに動くだけのエンジニアではなく、私は **テクニカルデザイン** を専門としています。標準的な実装よりも、ユーザー体験（UX）を最優先するための創造的な「解決策（Workarounds）」を見つけ出すことを得意としています。
+Steamでのリリースに向けて開発中。
 
----
+### SEALWAKE
 
-** 🧩「制限の中でこそ、最大の創造」**
+3DアクションRPGプロジェクト。
 
+アクションシステムやキャラクター制御、
+戦闘システムなどの設計・開発に取り組んでいます。
 
-【課題解決のアプローチ例】
+## 💻 Skills & Technologies
 
+### Game Development
 
-🚀【Bot 対策】技術よりも「体験」を優先した話
-技術よりも「体験」を優先し、セキュリティすらも遊びに変える
+- Unity / C#
+- 3D・2Dゲーム開発
+- アクション・戦闘システム
+- キャラクター制御
+- ゲームシステム設計
+- UI / UX
+- ビジュアル・ゲーム演出
+- WebGL / WebGPU
 
-*  課題 :  
-運営中のゲームで不正アクセス対策が必要になった際、Googleの認証システム（reCAPTCHA等）の導入が検討されました。しかし、ゲーム起動直後にWebライクな認証画面が出ることは、プレイヤーの没入感を著しく削ぐと判断しました。
+### Network & Multiplayer
 
-*  解決策（発想の転換）: 
-「認証もゲームにしてしまえばいい」と発想を転換。APIに頼らず、ゲーム内のアセットを活用してランダムな模様を順にタップさせる独自の「認証ミニゲーム」を考案・実装しました。
+- Epic Online Services（EOS）
+- Unity Netcode for GameObjects
+- Photon PUN 2
+- Steamworks
+- オンライン対戦・ロビーシステム
 
-*  成果 :  
-世界観を一切壊さずにBotを排除することに成功。「技術的な定石」ではありませんでしたが、プレイヤー体験としては「最も心地よい方法」を選べたと自負しています。
+### Game Design
 
-     
+- ゲーム企画・コンセプト設計
+- ゲームメカニクス設計
+- プロトタイピング
+- レベルデザイン
+- ナラティブとゲームシステムの融合
 
-🚀【Kinect】ハードの限界を「工夫」と「根性」で超えた話
-ハードの限界を「工夫」と「泥臭い調整」で突破する
+## 🕹️ Game Jams
 
-*  課題：
-Kinectを使った魔法使いのゲーム開発にて、「杖を振って魔法陣を描く」という仕様がありました。しかし、Kinectは「手」は認識しても「細い杖」や「手首の角度」までは正確に取得できず、企画倒れの危機にありました。
+長期開発だけでなく、国内外のゲームジャムにも
+積極的に参加しています。
 
-*  解決策（運用×計算）：
-ハイテクな画像認識に頼るのではなく、運用と計算でカバーしました。
-1. 運用： 大人と子供の立ち位置を床に指定して距離を固定。
-2. 計算： 「人は杖をこう持つはずだ」という仮説のもと、手の位置座標に「杖の長さ分の補正値（仮想オフセット）」を足して、杖の先端位置を擬似的に算出。
-何百回ものテストプレイを経て、確率的に「ここにあるはずだ」という値を割り出しました。
+アクション、ミステリー、アドベンチャー、
+メタフィクションなど、ジャンルに縛られず、
+さまざまなゲーム表現や技術に挑戦しています。
 
-*  成果：
-結果として、プレイヤーは違和感なく魔法陣を描けるようになり、直感的な操作感を実現しました。
+ゲームジャムは、新しいアイデアや技術を試し、
+自身の開発の可能性を広げる場でもあると考えています。
 
----
+## ✏️ Development Philosophy
 
-**【現在のステータス】**
-ロンドン（またはリモート）にて、インパクトのあるゲーム体験を共に作り上げる機会を探しています。
+ゲーム開発において大切にしているのは、
+技術そのものではなく、その先にあるプレイヤーの体験です。
 
-</details>
+新しい技術を取り入れながらも、
+ゲームならではの表現や遊びの可能性を追求しています。
 
----
+既存の枠組みにとらわれず、
+自分自身もまだ見たことのないゲーム体験を
+形にしていきたいと考えています。
 
-### 🧩 My Engineering Philosophy: "UX First"
-Unlike typical engineers who stick strictly to specs, I specialize in **Technical Design**—finding creative engineering solutions to prioritize Player Immersion.
+## 🤝 Collaboration
 
-#### 【Signature Solves】
+個人開発・チーム開発を問わず、
+他のクリエイターとの交流や共同制作にも興味があります。
 
-**🛡️ The "Diegetic" Bot Protection (UX First Security)**
-* **Challenge:** Implementing standard ReCAPTCHA in a live game would break immersion with a jarring web popup.
-* **Solution:** Designed an in-game verification mini-game where players tap randomized patterns using existing game assets.
-* **Result:** Successfully blocked bots while keeping the player fully immersed. Not the "industry standard" way, but the **player-first** way.
+ゲーム開発者同士の技術交流、
+作品のフィードバック、新しい企画への挑戦なども歓迎です。
 
-**🪄 The Kinect Wand (Overcoming Hardware Limits)**
-* **Challenge:** The Kinect sensor could track hands but couldn't detect the rotation of a thin wand.
-* **Solution:** Implemented a predictive offset algorithm combinining fixed player positioning with a mathematical hypothesis of "human ergonomics."
-* **Result:** Delivered a responsive wizarding experience that survived hundreds of hours of public use, proving that **math and ingenuity can outperform hardware specs.**
+## 🔗 Links
 
----
-
-### 🚀 Featured Projects
-
-| Project | Tech Stack | Description |
-| :--- | :--- | :--- |
-| **[Project Glass NPC Architecture](https://github.com/Kenji966/Project-Glass-NPC-Architecture)** | `FSM` `Delegate` `Unity 6` | A modular **Finite State Machine** for complex NPC lifecycles (Spawn → Order → React). Features O(1) state dispatching. |
-| **[RPG Combat System](https://github.com/Kenji966/Rpg-Action-Character-Controller-Combat-System)** | `3C` `DOTween` `Cinemachine` | A full **3rd-person combat loop** with combo chaining, camera lock-on, and hit-stop feedback. |
-| **[AR Educational Game](https://github.com/Kenji966/AR-Educational-Mini-Game-)** | `AR Foundation` `Mobile` | An interactive learning game featuring **voice recognition**, localization, and dynamic UI. |
-
----
-
-### 🛠 Tech Stack
-
-**Core:**
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white)
-![AR Foundation](https://img.shields.io/badge/AR_Foundation-000000?style=flat-square&logo=unity&logoColor=white)
-
-**Architecture & Tools:**
-`Finite State Machine (FSM)` `SOLID Principles` `Input System` `Cinemachine` `DOTween` `Git`
+- [Portfolio / Personal Website](https://kenji-games.vercel.app/)
+- [SUMIGIRI -墨斬り-](https://kenji-games.vercel.app/works/sumigiri)
+- [unityroom](https://unityroom.com/)
 
 ---
 
-### 📫 Contact
-* **Portfolio:** [Click Here](https://kenji-games.vercel.app/)
+**技術を、遊びに。アイデアを、体験に。**
