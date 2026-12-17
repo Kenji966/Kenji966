@@ -93,7 +93,7 @@ Steamでのリリースに向けて開発中。
 
 ## 🔗 Links
 
-- [Portfolio / Personal Website](https://kenji-games.vercel.app/)
+- [Personal Website](https://kenji-games.vercel.app/)
 - [SUMIGIRI -墨斬り-](https://kenji-games.vercel.app/works/sumigiri)
 - [unityroom](https://unityroom.com/)
 
